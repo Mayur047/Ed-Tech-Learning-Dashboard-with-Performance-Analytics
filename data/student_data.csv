@@ -1,0 +1,201 @@
+student_id,name,email,course,enrollment_date,last_login,days_since_last_login,login_count_7d,login_count_30d,video_watch_minutes,assignments_completed,engagement_level,quiz_1,quiz_2,quiz_3,quiz_4,quiz_5,average_quiz_score,dropout_risk,intervention_needed
+93930,Miranda Patterson,smalljeffrey@example.com,Data Science,2024-07-11,2024-08-26,307,14,24,41,4,Low,58,71,99,96,74,79.6,High,True
+58801,Jason Bolton,william41@example.org,Data Science,2025-03-14,2025-06-21,8,13,0,263,6,Medium,60,91,68,100,91,82.0,None,False
+6357,Laura Wood,joseph54@example.net,Web Development,2024-12-04,2025-03-06,115,6,24,39,4,Low,65,44,75,100,71,71.0,High,True
+96448,Aaron Santiago,loweryandrew@example.com,Data Science,2024-09-05,2024-10-19,253,13,24,415,1,Low,68,82,56,71,94,74.2,High,True
+6923,Kimberly Gonzalez,zwalker@example.org,UX Design,2025-06-15,2025-06-17,12,6,0,62,0,Medium,86,97,85,82,89,87.8,None,False
+52001,Loretta Mason,wilsonlinda@example.com,UX Design,2024-07-12,2025-04-10,80,12,25,104,6,Low,70,76,58,82,72,71.6,High,True
+91553,Abigail Hanson,wendy11@example.com,Digital Marketing,2025-04-28,2025-05-30,30,14,10,186,4,Medium,74,79,56,34,64,61.4,None,False
+754,Justin Thomas,paulpotts@example.com,Web Development,2024-10-28,2025-02-09,140,6,16,227,3,Low,99,88,44,72,76,75.8,High,True
+40679,Brett Reilly,smithbarbara@example.org,Digital Marketing,2024-08-21,2025-02-14,135,7,9,86,1,Low,80,95,71,96,62,80.8,High,True
+95295,Jesse Griffin,traceyware@example.net,Digital Marketing,2024-10-26,2025-01-23,157,10,6,439,7,Low,76,49,66,67,62,64.0,High,True
+74639,Amanda Johns,stacy48@example.org,Web Development,2024-08-03,2024-08-04,329,10,4,231,4,Low,71,59,74,54,84,68.4,High,True
+17490,Mathew Francis,ronald61@example.com,Cybersecurity,2024-12-24,2025-06-02,27,8,20,252,1,Medium,68,80,94,69,57,73.6,None,False
+35183,Joseph Shah,jacob62@example.net,UX Design,2024-10-17,2024-12-30,181,1,11,447,0,Low,74,73,81,67,89,76.8,High,True
+17341,Victoria Smith,shannon95@example.net,Digital Marketing,2024-09-09,2024-12-01,210,13,21,308,2,Low,100,70,65,48,98,76.2,High,True
+432,Rachel Smith,madams@example.com,Data Science,2025-05-16,2025-06-13,16,11,4,192,1,Medium,69,63,67,78,94,74.2,None,False
+37346,Jason Lang,gonzalezkristen@example.net,Digital Marketing,2024-07-12,2025-05-29,31,1,27,327,0,Low,70,78,94,60,60,72.4,Medium,True
+82006,Tabitha Torres,lesliemeyer@example.com,Cybersecurity,2025-04-27,2025-06-07,22,13,23,84,9,Medium,78,69,69,66,86,73.6,None,False
+93382,Sarah Williams,dandrews@example.net,Web Development,2024-07-29,2025-02-18,131,7,24,237,4,Low,57,72,56,82,68,67.0,High,True
+57879,Jennifer Kane,vfleming@example.com,Web Development,2024-09-27,2024-11-12,229,8,1,29,2,Low,65,55,85,61,72,67.6,High,True
+36847,Leslie Campbell,lhouston@example.org,UX Design,2024-07-05,2024-10-10,262,1,15,382,6,Low,57,61,100,67,37,64.4,High,True
+4185,Kathy Short,hudsonmary@example.com,Cybersecurity,2025-01-08,2025-05-17,43,4,3,278,8,Low,83,61,62,48,100,70.8,Medium,True
+84797,Edward Cole,sbaker@example.org,Cybersecurity,2025-01-29,2025-05-12,48,7,5,262,3,Low,52,58,78,58,97,68.6,Medium,True
+69890,Mario Joseph,hollyneal@example.net,Cybersecurity,2025-04-28,2025-05-23,37,6,10,213,10,Low,51,67,60,80,54,62.4,Medium,True
+82171,Karen Barry,anna10@example.com,Digital Marketing,2024-11-26,2025-01-27,153,1,21,89,8,Low,65,73,56,51,52,59.4,High,True
+14217,Erika Raymond,kingtiffany@example.net,UX Design,2025-03-04,2025-03-05,116,2,11,411,3,Low,100,93,83,84,93,90.6,High,True
+69663,Julia Holloway,william74@example.net,Web Development,2024-08-10,2025-04-01,89,7,28,209,4,Low,80,71,60,56,67,66.8,High,True
+87688,Troy Brown,wcarney@example.net,UX Design,2025-02-06,2025-02-09,140,0,2,406,8,Low,68,62,76,92,76,74.8,High,True
+98512,Jessica Hill,lisa70@example.org,Digital Marketing,2024-12-04,2025-03-01,120,1,2,404,10,Low,70,72,65,65,73,69.0,High,True
+55741,Evan Gibbs,daniel96@example.net,Web Development,2024-11-21,2024-12-17,194,8,1,297,6,Low,63,67,69,84,70,70.6,High,True
+22144,Kathleen Branch,thomashendricks@example.com,UX Design,2024-09-10,2025-04-10,80,5,17,158,2,Low,56,57,70,49,90,64.4,High,True
+71665,Jason Williams,ewilliams@example.org,Cybersecurity,2025-01-16,2025-05-19,41,8,1,169,10,Low,55,71,85,74,77,72.4,Medium,True
+56172,Crystal Howe,taylorjill@example.com,Digital Marketing,2024-07-06,2025-02-05,144,6,3,69,2,Low,71,54,60,97,99,76.2,High,True
+57588,Carol Reyes,ugibbs@example.com,Cybersecurity,2024-08-27,2024-10-25,247,12,21,367,4,Low,85,92,74,72,74,79.4,High,True
+60669,Tiffany Collins,miranda24@example.net,Web Development,2024-10-12,2024-10-22,250,3,30,384,8,Low,92,98,46,75,62,74.6,High,True
+6030,Justin Collins,danielbennett@example.org,Digital Marketing,2024-11-28,2025-06-24,5,10,16,354,9,High,92,100,59,43,69,72.6,Low,False
+32987,Shelly Kelly,samanthameyer@example.com,Cybersecurity,2024-10-06,2025-05-27,33,11,13,183,3,Low,78,46,81,64,51,64.0,Medium,True
+53254,Michelle Robinson,heathergreen@example.org,UX Design,2024-10-08,2024-12-15,196,5,26,244,1,Low,78,66,76,74,100,78.8,High,True
+59167,James Phillips,burkesarah@example.org,Data Science,2025-04-07,2025-04-10,80,5,17,249,5,Low,88,53,59,76,49,65.0,High,True
+5342,Mckenzie Sanders,spencerbrian@example.net,UX Design,2024-12-27,2025-05-24,36,12,30,402,7,Low,100,76,67,90,67,80.0,Medium,True
+24405,Cristian Ellis,michael03@example.org,UX Design,2024-07-27,2024-09-14,288,14,8,109,9,Low,75,87,69,93,82,81.2,High,True
+11510,Derek Novak,ismith@example.com,UX Design,2024-08-27,2025-01-12,168,2,30,331,10,Low,82,79,54,70,81,73.2,High,True
+91377,Nathan Reynolds,johnsonangela@example.net,UX Design,2025-02-26,2025-04-09,81,6,4,121,6,Low,92,81,84,71,97,85.0,High,True
+38570,Carl Richmond,john90@example.org,Data Science,2025-02-03,2025-04-02,88,13,8,450,1,Low,74,66,73,52,61,65.2,High,True
+75669,Michael Carter,william74@example.net,Data Science,2025-01-24,2025-02-27,122,0,4,318,8,Low,75,77,82,75,28,67.4,High,True
+13312,Traci Lopez,ojones@example.com,Data Science,2024-08-05,2025-06-26,3,14,1,458,7,High,73,60,61,45,66,61.0,Low,False
+46679,Lisa Parker,paul26@example.com,Digital Marketing,2025-04-18,2025-05-20,40,14,30,308,10,Low,47,79,73,74,63,67.2,Medium,True
+37529,Hannah Leon,waterssandra@example.org,Web Development,2024-09-08,2024-11-25,216,13,12,368,0,Low,57,76,51,72,45,60.2,High,True
+84995,Andrew Hernandez,deborahhouston@example.com,Web Development,2024-10-07,2025-06-23,6,0,26,293,6,High,50,79,76,96,76,75.4,Low,False
+51867,Ashley Allen,pattersonmonique@example.net,Web Development,2025-03-27,2025-05-23,37,4,15,474,9,Low,84,72,94,60,76,77.2,Medium,True
+59243,Alexander Warner,ericaduncan@example.net,Data Science,2024-11-26,2025-02-04,145,6,1,365,10,Low,65,71,81,71,82,74.0,High,True
+77897,Matthew Davis,janeosborne@example.net,Digital Marketing,2025-04-27,2025-04-29,61,7,0,169,10,Low,100,68,76,93,73,82.0,High,True
+39108,Deborah Taylor,amberleon@example.com,Cybersecurity,2024-11-25,2025-03-31,90,4,1,180,5,Low,48,55,87,67,77,66.8,High,True
+99638,Alex White,dawn48@example.net,Cybersecurity,2025-02-07,2025-04-11,79,11,13,489,4,Low,57,93,57,70,81,71.6,High,True
+61446,Richard Chavez,alexanderchan@example.net,Data Science,2025-05-25,2025-05-30,30,14,1,39,5,Medium,69,79,100,71,70,77.8,None,False
+92510,Lisa Ruiz,sallybrooks@example.net,Digital Marketing,2024-11-11,2025-04-10,80,3,11,471,0,Low,100,76,80,95,77,85.6,High,True
+51780,Christopher Allen,freemangina@example.com,UX Design,2024-08-11,2025-02-28,121,8,20,486,4,Low,50,74,88,78,81,74.2,High,True
+86651,Tiffany Lloyd,csmith@example.org,Digital Marketing,2025-01-01,2025-02-13,136,1,20,209,0,Low,69,81,81,75,89,79.0,High,True
+61799,Robert Trevino,xevans@example.org,UX Design,2024-06-29,2024-11-12,229,0,3,173,9,Low,69,58,58,70,86,68.2,High,True
+7515,David Smith,acarpenter@example.net,Data Science,2025-03-21,2025-05-27,33,3,15,286,4,Low,89,88,70,84,83,82.8,Medium,True
+9544,Jeremy Reyes,hharmon@example.net,Web Development,2025-05-27,2025-06-11,18,8,2,297,0,Medium,63,72,88,59,82,72.8,Medium,True
+47083,Jeanne Kramer,brent17@example.org,Web Development,2025-06-20,2025-06-24,5,1,14,140,5,High,93,77,72,53,82,75.4,Low,False
+30241,Dr. Allison Obrien,vsolomon@example.com,Cybersecurity,2024-06-29,2025-02-27,122,0,5,363,4,Low,93,100,77,68,64,80.4,High,True
+4865,David Chandler,apeterson@example.org,UX Design,2025-01-31,2025-05-12,48,7,13,317,8,Low,95,82,81,70,81,81.8,Medium,True
+73000,Jordan Waters,ricardo13@example.net,UX Design,2024-10-30,2025-04-05,85,3,1,118,9,Low,70,71,73,83,86,76.6,High,True
+53183,Cassandra White,phillipsrebecca@example.org,Cybersecurity,2024-10-12,2025-06-27,2,12,28,323,1,High,97,36,62,33,89,63.4,Low,False
+79574,Rhonda Johnston,steelejustin@example.com,UX Design,2025-05-05,2025-05-30,30,11,20,32,10,Medium,61,54,92,85,47,67.8,None,False
+83109,Melinda Good,reneemunoz@example.com,Digital Marketing,2024-08-26,2025-04-27,63,3,22,218,3,Low,72,59,39,94,83,69.4,High,True
+56641,Jeffrey Wright,smithjason@example.com,UX Design,2024-07-28,2024-10-04,268,8,27,0,9,Low,71,67,80,89,52,71.8,High,True
+39725,Adam Johnson,annettewarner@example.com,Web Development,2025-05-14,2025-06-27,2,11,21,303,3,High,81,68,65,54,81,69.8,Medium,True
+51673,Beth Jacobs,christopherramirez@example.com,Web Development,2025-02-17,2025-06-11,18,9,22,45,4,Medium,51,97,48,67,75,67.6,Medium,True
+55980,Erin Curry,jeffrey61@example.org,Web Development,2024-09-15,2025-06-05,24,6,19,462,3,Medium,47,88,51,81,61,65.6,Medium,True
+71068,Leslie Gutierrez,sabrinawolfe@example.org,Cybersecurity,2025-03-23,2025-05-24,36,2,24,245,10,Low,47,80,86,64,89,73.2,Medium,True
+19892,Victoria Goodman,alexwalker@example.net,Cybersecurity,2024-09-14,2025-06-24,5,1,27,104,4,High,76,79,77,81,98,82.2,Low,False
+12280,Paul Martin,blackpatricia@example.org,Cybersecurity,2025-03-16,2025-05-01,59,8,8,490,5,Low,67,70,63,63,69,66.4,Medium,True
+49050,Yvonne Norris,michael32@example.com,Cybersecurity,2024-12-29,2025-03-22,99,7,12,173,6,Low,66,86,82,87,55,75.2,High,True
+83396,Danny Reed,mary27@example.org,Digital Marketing,2024-09-30,2025-06-19,10,8,4,160,8,Medium,69,72,80,84,99,80.8,None,False
+8026,Terri Robinson,parkerelizabeth@example.org,Data Science,2025-02-25,2025-05-26,34,7,18,414,1,Low,71,75,72,76,53,69.4,Medium,True
+47132,Alexander Brewer,patrickcampos@example.net,Web Development,2025-06-09,2025-06-15,14,0,13,294,8,Medium,48,81,63,56,68,63.2,Medium,True
+88507,Kent Rogers,wardnicholas@example.com,Cybersecurity,2025-06-18,2025-06-25,4,8,26,359,3,High,69,72,67,80,80,73.6,Low,False
+3848,Renee Carney,cory04@example.com,Cybersecurity,2024-10-09,2024-10-09,263,4,0,377,6,Low,83,53,85,97,34,70.4,High,True
+34244,Dawn Jones,erik28@example.org,Web Development,2024-11-03,2025-01-06,174,3,29,256,9,Low,96,97,74,73,65,81.0,High,True
+78383,Darrell Hubbard,shelby40@example.com,Cybersecurity,2024-07-04,2024-11-27,214,5,14,142,7,Low,78,76,95,80,71,80.0,High,True
+97756,Charles Miranda,kayla35@example.com,UX Design,2025-01-03,2025-04-11,79,13,0,229,6,Low,62,76,90,70,78,75.2,High,True
+93982,Christina Frost,michaelwashington@example.net,Data Science,2024-09-22,2024-10-01,271,0,10,205,3,Low,72,75,51,70,98,73.2,High,True
+71770,Franklin Gonzalez,coxelizabeth@example.com,Web Development,2025-06-05,2025-06-12,17,10,20,413,6,Medium,100,88,76,83,61,81.6,None,False
+6901,Louis Logan,cheryl99@example.net,Cybersecurity,2025-04-18,2025-06-26,3,14,17,59,10,High,47,82,55,92,73,69.8,Low,False
+49838,Billy Morris,jason00@example.com,Data Science,2025-06-28,2025-06-28,1,5,4,469,8,High,99,54,77,73,81,76.8,Low,False
+69129,Marcus Rivas,rodneyward@example.org,Digital Marketing,2025-01-01,2025-05-16,44,13,10,86,4,Low,60,88,53,93,57,70.2,Medium,True
+11315,Angela Haas,christopherfrench@example.net,Cybersecurity,2024-08-31,2024-12-27,184,9,15,446,3,Low,68,79,64,100,51,72.4,High,True
+50703,Samantha Huber,batescarmen@example.net,Web Development,2025-05-26,2025-06-17,12,0,26,133,3,Medium,75,69,84,79,91,79.6,None,False
+58181,Steven Waller,karen00@example.net,Digital Marketing,2024-10-19,2025-04-09,81,0,12,59,9,Low,88,76,100,69,79,82.4,High,True
+8204,Nicholas Khan,teresa54@example.com,Digital Marketing,2024-10-11,2024-11-30,211,5,6,450,5,Low,89,65,56,78,95,76.6,High,True
+36220,Jennifer Gonzales,dianasalinas@example.org,Digital Marketing,2025-06-22,2025-06-27,2,1,21,496,0,High,73,100,75,59,64,74.2,Low,False
+59620,Kristie Alvarado DVM,uramirez@example.net,Digital Marketing,2025-03-19,2025-06-03,26,9,19,107,0,Medium,69,51,70,64,99,70.6,None,False
+81888,Sherry Chapman,timothyjuarez@example.com,Digital Marketing,2025-03-03,2025-06-08,21,14,28,20,7,Medium,55,71,68,91,94,75.8,None,False
+75711,Deborah Hayes,aroberts@example.org,Cybersecurity,2025-03-10,2025-05-02,58,8,6,241,2,Low,100,79,37,71,60,69.4,Medium,True
+27311,Mary Wise,warnold@example.net,UX Design,2025-01-07,2025-03-08,113,2,27,207,6,Low,68,69,67,99,69,74.4,High,True
+98171,James Delgado,fmason@example.net,Data Science,2024-11-25,2025-03-01,120,5,17,164,4,Low,63,47,60,67,90,65.4,High,True
+34067,Kelsey Jones,nmullen@example.net,Cybersecurity,2025-04-23,2025-05-06,54,6,28,335,4,Low,90,100,50,84,86,82.0,Medium,True
+91295,Christopher Schaefer,jjones@example.com,UX Design,2024-09-28,2025-01-02,178,0,11,435,3,Low,78,72,86,71,63,74.0,High,True
+64311,Lauren Mitchell,kevinjackson@example.com,Data Science,2025-04-12,2025-05-13,47,9,21,500,4,Low,88,76,62,48,93,73.4,Medium,True
+57985,Autumn Schultz,susanburton@example.net,Web Development,2024-07-14,2025-04-20,70,3,7,351,4,Low,79,40,91,87,61,71.6,High,True
+89476,Steven Campbell,christinesmith@example.org,Cybersecurity,2024-12-30,2025-05-26,34,9,8,458,4,Low,88,77,93,65,87,82.0,Medium,True
+99736,Brenda Hammond,jensenrobert@example.net,Digital Marketing,2025-05-10,2025-05-19,41,9,6,312,4,Low,72,85,77,78,69,76.2,Medium,True
+95142,Joyce Johnson,joseph64@example.org,UX Design,2024-11-08,2025-02-23,126,9,28,146,5,Low,77,84,71,67,67,73.2,High,True
+66647,Alexander Allen,dianahanson@example.org,UX Design,2025-04-16,2025-05-26,34,6,4,258,5,Low,89,68,66,72,68,72.6,Medium,True
+74208,Theresa Hall,michaelwheeler@example.net,Data Science,2025-01-08,2025-02-22,127,13,30,402,7,Low,100,100,85,69,76,86.0,High,True
+55985,Janet Wilson,morenomelvin@example.org,Data Science,2024-12-26,2025-04-21,69,13,28,323,10,Low,80,59,69,60,76,68.8,High,True
+65477,Gina Flores,miguel18@example.com,Cybersecurity,2024-12-24,2025-05-11,49,7,25,304,6,Low,74,72,68,55,75,68.8,Medium,True
+58244,Joseph Mcdonald,rebeccarich@example.net,Cybersecurity,2024-07-18,2024-11-27,214,9,7,169,3,Low,77,46,88,64,84,71.8,High,True
+9848,Stanley Miller,hkelly@example.com,Digital Marketing,2024-12-25,2025-01-24,156,1,23,127,6,Low,67,67,87,68,63,70.4,High,True
+68523,Amanda Burke,bethdecker@example.com,UX Design,2025-02-27,2025-05-11,49,9,5,63,9,Low,60,82,87,98,73,80.0,Medium,True
+89534,Kelly Vargas,nicholscarolyn@example.com,Data Science,2024-10-28,2024-12-04,207,9,8,232,0,Low,67,78,57,77,100,75.8,High,True
+49036,Joseph Grimes,michaelcruz@example.net,Data Science,2025-05-03,2025-06-05,24,14,19,51,10,Medium,79,90,63,83,85,80.0,None,False
+96197,Natalie Miller,hmartinez@example.net,Cybersecurity,2025-04-17,2025-05-12,48,13,14,37,7,Low,60,72,91,97,70,78.0,Medium,True
+44939,Shawn Ward,crichardson@example.com,Cybersecurity,2024-11-07,2024-12-12,199,11,22,41,5,Low,74,66,64,70,63,67.4,High,True
+83182,Dawn Long,qlandry@example.org,Data Science,2025-06-21,2025-06-22,7,10,21,439,9,High,99,74,55,92,89,81.8,Low,False
+27141,Joel Morgan,baileybrianna@example.com,UX Design,2024-12-10,2025-05-18,42,10,25,227,9,Low,81,71,86,69,72,75.8,Medium,True
+99627,Anthony Scott,gravesamanda@example.com,UX Design,2024-12-25,2025-03-29,92,7,25,166,2,Low,48,83,44,62,91,65.6,High,True
+28274,Teresa Welch,lisahill@example.com,Digital Marketing,2025-05-29,2025-05-29,31,12,16,278,10,Low,89,84,79,79,48,75.8,Medium,True
+51747,Nicole Garrett,robert47@example.com,Data Science,2025-06-21,2025-06-24,5,10,7,138,0,High,74,88,82,88,67,79.8,Low,False
+22972,Eric Smith,christine42@example.org,Web Development,2025-04-15,2025-05-26,34,8,23,432,9,Low,74,68,57,58,72,65.8,Medium,True
+38222,Robin Davis,jfranklin@example.com,Web Development,2024-09-08,2025-04-24,66,9,18,128,6,Low,80,83,83,89,47,76.4,High,True
+1272,Mackenzie Washington,fbeck@example.org,UX Design,2024-09-05,2025-01-25,155,9,24,16,6,Low,92,33,71,85,73,70.8,High,True
+16473,Oscar Morgan,bkent@example.org,Data Science,2025-06-06,2025-06-06,23,4,26,55,1,Medium,73,81,72,89,92,81.4,None,False
+65539,Sharon Martinez,grahamwayne@example.net,Cybersecurity,2024-10-01,2025-05-05,55,8,28,163,8,Low,57,66,81,58,79,68.2,Medium,True
+38534,Natalie Bonilla,hectorbrown@example.org,Data Science,2025-03-23,2025-05-02,58,11,24,67,3,Low,71,100,74,73,55,74.6,Medium,True
+88209,Kyle Mack,warneryolanda@example.net,Data Science,2024-08-07,2025-05-11,49,5,12,80,10,Low,79,88,74,77,79,79.4,Medium,True
+18134,Eric Smith,russellkelli@example.org,UX Design,2025-05-19,2025-06-16,13,0,29,219,10,Medium,83,83,92,69,84,82.2,None,False
+90169,Kristi Shields,pollardjoseph@example.org,Web Development,2024-10-20,2024-10-26,246,2,15,109,3,Low,60,66,86,98,100,82.0,High,True
+57553,Timothy Bond,christopher37@example.net,UX Design,2025-01-09,2025-04-17,73,4,12,228,8,Low,88,66,50,83,77,72.8,High,True
+85548,Randy Johnson,brittanyvaughn@example.org,Cybersecurity,2025-02-13,2025-04-13,77,2,18,122,2,Low,47,62,67,69,94,67.8,High,True
+77845,Kayla Goodwin,cwilliams@example.org,Digital Marketing,2024-08-07,2024-11-06,235,8,27,287,3,Low,56,61,96,86,90,77.8,High,True
+80389,Valerie Webb,jason19@example.com,Web Development,2024-09-08,2024-12-08,203,0,7,89,8,Low,70,63,78,87,73,74.2,High,True
+93044,Deborah Maldonado,rodriguezmichael@example.net,Data Science,2024-07-10,2024-12-06,205,9,16,3,4,Low,46,92,88,67,100,78.6,High,True
+19471,Oscar Rodriguez,rodriguezjonathan@example.com,Cybersecurity,2025-05-31,2025-06-12,17,14,23,348,4,Medium,73,71,40,71,63,63.6,None,False
+70464,Lisa Benitez,nealmike@example.com,Cybersecurity,2025-02-03,2025-02-23,126,9,7,134,10,Low,83,63,58,69,84,71.4,High,True
+90813,Alicia Santos,nathan44@example.com,Cybersecurity,2024-09-15,2024-09-15,287,0,13,30,0,Low,91,33,94,50,98,73.2,High,True
+63770,Sarah Cooper,martinezelizabeth@example.com,Digital Marketing,2025-04-14,2025-06-17,12,1,1,414,2,Medium,72,89,84,64,61,74.0,None,False
+7360,Michael Braun,zmcbride@example.net,Digital Marketing,2024-07-22,2024-09-21,281,6,14,379,1,Low,81,74,67,82,68,74.4,High,True
+71647,Taylor Gutierrez,sanderskelly@example.com,UX Design,2025-03-04,2025-06-15,14,6,2,386,10,Medium,87,65,76,72,89,77.8,None,False
+97004,Kendra Chavez,susan54@example.org,UX Design,2025-02-25,2025-06-08,21,9,4,125,3,Medium,50,67,68,73,80,67.6,None,False
+28217,Holly Jackson,thomasernest@example.net,Digital Marketing,2025-03-16,2025-06-12,17,13,19,310,9,Medium,59,49,67,62,74,62.2,None,False
+53286,John Mcfarland,ohendrix@example.org,Data Science,2024-07-06,2025-01-21,159,3,2,361,3,Low,83,80,66,71,62,72.4,High,True
+18347,Steven Davis,waltersgeorge@example.net,Cybersecurity,2024-12-21,2025-02-01,148,3,17,382,8,Low,86,100,71,83,77,83.4,High,True
+7354,Spencer Burgess,erica36@example.org,Cybersecurity,2024-10-01,2025-01-23,157,14,30,30,9,Low,76,75,91,68,65,75.0,High,True
+83713,Lance Munoz,mcdonaldpaula@example.net,Web Development,2024-09-18,2025-02-02,147,5,29,348,3,Low,82,65,74,84,62,73.4,High,True
+66994,Gina Thomas,jocelyn35@example.org,Digital Marketing,2024-10-25,2025-04-20,70,8,22,353,5,Low,65,63,90,53,84,71.0,High,True
+56568,Melissa Norman,wsuarez@example.org,Data Science,2025-01-10,2025-01-10,170,1,28,103,8,Low,60,59,74,92,51,67.2,High,True
+54904,Sarah Wheeler,jhall@example.org,Cybersecurity,2025-05-24,2025-05-27,33,0,22,277,9,Low,59,76,74,57,91,71.4,Medium,True
+34309,Brian Blevins,kparker@example.com,Data Science,2025-01-29,2025-02-08,141,13,13,385,4,Low,88,57,78,91,53,73.4,High,True
+6502,Brian Clayton,kemptimothy@example.com,UX Design,2024-12-07,2025-02-19,130,9,9,88,3,Low,85,91,27,74,61,67.6,High,True
+85388,Stanley Rose,jeremy34@example.net,Data Science,2025-03-08,2025-03-21,100,11,24,398,8,Low,96,100,81,95,99,94.2,High,True
+85582,Michael Banks,vjones@example.com,UX Design,2024-12-28,2025-03-26,95,6,10,405,5,Low,53,69,56,90,93,72.2,High,True
+42293,Dean Thompson,wanda45@example.com,Web Development,2024-11-17,2024-12-25,186,11,15,344,2,Low,61,100,80,80,81,80.4,High,True
+5689,Vincent Rivera,monroeamanda@example.org,Digital Marketing,2025-05-18,2025-06-15,14,12,15,29,5,Medium,62,57,77,77,70,68.6,None,False
+5765,Melissa Ellison,sarahclark@example.org,Data Science,2024-11-23,2025-01-10,170,9,7,447,6,Low,54,100,73,63,98,77.6,High,True
+80611,Juan Yu,shermanevan@example.org,UX Design,2025-03-13,2025-06-01,28,8,14,294,7,Medium,71,85,77,79,55,73.4,None,False
+12133,Michael Gonzalez,nicole18@example.com,UX Design,2024-12-12,2024-12-30,181,13,16,414,4,Low,70,50,97,71,78,73.2,High,True
+40314,George Bowen,matthew54@example.net,Cybersecurity,2025-02-07,2025-03-04,117,13,15,405,5,Low,74,63,71,63,79,70.0,High,True
+35784,Elizabeth Butler,ekrueger@example.org,Data Science,2024-07-21,2024-08-12,321,10,15,293,7,Low,83,84,86,97,76,85.2,High,True
+8292,Edward Fields,makaylamyers@example.net,UX Design,2025-02-21,2025-05-07,53,12,3,225,4,Low,66,88,77,41,78,70.0,Medium,True
+268,Frank Hayes,jasminerose@example.net,Digital Marketing,2025-05-14,2025-06-28,1,0,5,206,4,High,87,77,85,62,92,80.6,Low,False
+57805,Brittany Ramirez,jamessuarez@example.org,Digital Marketing,2024-12-29,2025-05-24,36,4,0,19,4,Low,100,82,76,83,84,85.0,Medium,True
+62453,Eric Shepard,ywhitehead@example.net,Digital Marketing,2024-09-22,2024-12-26,185,1,13,128,1,Low,76,68,76,74,71,73.0,High,True
+90196,Jeffery Rosales,brownvictor@example.org,UX Design,2024-08-31,2024-09-09,293,7,2,25,5,Low,54,70,79,51,57,62.2,High,True
+81405,Andrew Brown,stephenfrazier@example.com,Digital Marketing,2024-12-08,2025-06-19,10,9,19,54,5,Medium,82,70,98,66,60,75.2,None,False
+388,Joyce Oconnell,osloan@example.org,Digital Marketing,2024-12-30,2025-04-29,61,6,14,257,3,Low,67,74,77,74,93,77.0,High,True
+14974,Kyle Lopez,lewismichael@example.org,Web Development,2024-10-21,2024-12-26,185,2,13,257,1,Low,65,79,64,51,67,65.2,High,True
+59546,Tracy Armstrong,todd14@example.com,Web Development,2024-12-15,2025-02-28,121,13,20,411,7,Low,68,100,73,74,65,76.0,High,True
+53468,Dale Joseph,igomez@example.org,UX Design,2025-02-19,2025-05-14,46,8,7,336,7,Low,62,96,100,61,82,80.2,Medium,True
+74657,Kevin Martin,seanbarry@example.net,Data Science,2024-12-08,2025-01-27,153,3,10,288,9,Low,70,70,55,76,73,68.8,High,True
+84259,Anthony Henderson,wendyosborne@example.org,Web Development,2025-04-06,2025-06-01,28,5,12,244,8,Medium,59,81,90,68,77,75.0,Medium,True
+98492,Michelle Jefferson,ramirezwilliam@example.com,Cybersecurity,2025-01-09,2025-05-03,57,0,0,67,3,Low,94,88,100,89,81,90.4,Medium,True
+49894,Ruth Roman,jamesgonzalez@example.org,Data Science,2025-03-22,2025-05-18,42,0,4,233,4,Low,41,46,96,64,88,67.0,Medium,True
+59756,Nicole Colon,glamb@example.org,Data Science,2024-07-20,2024-08-15,318,5,8,4,2,Low,43,98,77,59,70,69.4,High,True
+77732,William Bates,jessicahorn@example.com,Digital Marketing,2024-12-24,2025-06-19,10,14,29,159,4,Medium,94,88,83,58,78,80.2,None,False
+36227,Paul Mccall,nhayes@example.com,Digital Marketing,2024-08-15,2025-01-15,165,1,27,458,10,Low,75,79,70,94,61,75.8,High,True
+12925,Catherine Warren,troy52@example.net,Data Science,2024-10-24,2025-04-30,60,9,18,71,5,Low,75,100,86,75,79,83.0,Medium,True
+56010,Alex Carter,osanchez@example.com,Data Science,2024-11-26,2025-03-31,90,11,13,198,4,Low,73,59,95,81,73,76.2,High,True
+10742,Austin Casey,johnsonchristopher@example.org,Data Science,2024-10-02,2025-01-22,158,3,14,80,0,Low,83,70,74,59,67,70.6,High,True
+42210,Alex Castro,rrice@example.com,Cybersecurity,2025-01-12,2025-04-02,88,3,20,310,7,Low,97,96,75,59,77,80.8,High,True
+97888,Sandra Davis,nathancook@example.com,UX Design,2024-11-08,2025-03-22,99,11,25,170,2,Low,90,83,73,65,77,77.6,High,True
+19169,Margaret Jensen,greenrobert@example.com,UX Design,2025-06-10,2025-06-16,13,8,4,492,0,Medium,78,51,62,90,82,72.6,None,False
+57898,Natasha Kelly,anthonyadams@example.org,Data Science,2025-06-15,2025-06-22,7,10,8,294,5,High,100,72,72,70,75,77.8,Low,False
+12655,Lisa Clay,bowencaitlin@example.org,UX Design,2024-08-30,2024-11-28,213,6,27,57,6,Low,88,70,81,78,79,79.2,High,True
+4576,Samuel Stewart,mariah95@example.com,Data Science,2025-01-02,2025-06-24,5,14,18,194,9,High,62,98,70,77,86,78.6,Low,False
+30520,Emily Harris,bowmanjessica@example.net,Cybersecurity,2024-09-01,2024-11-09,232,12,21,288,2,Low,72,53,67,67,66,65.0,High,True
+22181,Shelly Patel,kbaldwin@example.net,Web Development,2025-06-27,2025-06-28,1,0,26,334,7,High,88,64,77,70,81,76.0,Low,False
+81363,Kurt Clark,wallsmichael@example.org,Cybersecurity,2024-11-19,2025-02-13,136,4,14,482,5,Low,87,100,100,88,55,86.0,High,True
+89722,Elizabeth Hensley,pfoster@example.net,Cybersecurity,2025-02-09,2025-04-28,62,2,29,386,10,Low,63,81,79,68,82,74.6,High,True
+75233,Savannah Cordova,teresamoore@example.com,UX Design,2024-07-26,2025-01-13,167,4,19,457,9,Low,73,45,73,75,74,68.0,High,True
+30445,Michael Ford,shelbyshaffer@example.org,Cybersecurity,2025-06-16,2025-06-27,2,12,28,233,7,High,87,61,49,69,53,63.8,Low,False
+34624,Jeanne Lee,baileymitchell@example.org,Cybersecurity,2025-01-31,2025-05-14,46,11,19,473,9,Low,85,81,66,88,56,75.2,Medium,True
+21596,Lindsay Jones,aguilarmonique@example.org,Data Science,2024-09-20,2025-06-04,25,0,19,95,8,Medium,100,70,77,80,91,83.6,None,False
+68584,Kevin Nguyen,davidhamilton@example.com,UX Design,2024-08-05,2024-08-23,310,0,6,231,6,Low,55,100,85,75,80,79.0,High,True
+51657,Lisa Sullivan,david06@example.net,UX Design,2025-01-20,2025-04-30,60,13,18,246,8,Low,70,82,79,58,100,77.8,Medium,True
+52668,Michael Rice,ldunn@example.org,UX Design,2025-03-15,2025-05-06,54,1,9,214,0,Low,67,65,100,86,48,73.2,Medium,True
+14614,James Johnson,trevorcalderon@example.com,Digital Marketing,2025-05-13,2025-05-28,32,0,5,49,4,Low,71,72,80,76,94,78.6,Medium,True
+95969,Rebecca Harrison,okelley@example.com,Web Development,2025-06-11,2025-06-19,10,13,11,389,4,Medium,74,80,80,73,29,67.2,None,False
